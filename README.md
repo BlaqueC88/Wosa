@@ -117,3 +117,13 @@ The notification handler checks the signature (made with a secret passphrase), t
 ## Author
 
 Built by Sibusiso Gabela, a self-taught web developer based in South Africa.
+## Live demo
+
+- Site: https://wosa-theta.vercel.app
+- API health check: https://wosa-tan.vercel.app/api/health
+
+Payments run through the Payfast sandbox, so you can place and pay for a test order without using real money.
+
+## Deployment
+
+Two Vercel projects from this repo: server (Express API on Neon Postgres) and client (React Router, static build). The client forwards /api/* to the server so login cookies stay on one domain.
